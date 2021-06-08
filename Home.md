@@ -1,1 +1,4 @@
 Surf & Shake shop in Oahu... before invest own savings need investor support and garnered interest from W. Avy... he is a fan but has concern about weather as he invested in surf shop early in his career and shop closed b/c after opening during a bad weather season.  He needs to see due diligence in our analysis on the viability of the business relative to the weather on the island.  In the analysis we are not only looking at island of Oahu, as if the first shop does well our investor is interested in expanding the shop to other viable island locations.
+
+
+Tools we use for our analysis are both Jupyter notebooks and VS Code as well as the Python SQLAlchemy package to query the SQLite db with climate data for various weather stations across the islands.
